@@ -68,7 +68,7 @@ The Sensor Node is an autonomous, low-power unit placed in the soil bed to read 
 <table>
   <tr>
     <td align="center">
-       <img width="400" alt="Sensor Node PCB Trace Routing" src="Assets/SensorNode_PCBTraceRoutingNew.png"><br>
+       <img width="400" alt="image" src="https://github.com/user-attachments/assets/bbe8f1d0-461f-4327-b366-43e8302f8f96" /><br>
       PCB Trace Routing
     </td>
     <td align="center">
