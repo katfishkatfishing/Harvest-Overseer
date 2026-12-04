@@ -112,10 +112,6 @@ _Here's a photo of the Master Node PCB in the case._
       <img width="400" alt="3D PCB in case" src="Assets/MasterUnitInCase.png"><br>
       Master Node 3D PCB in case
     </td>
-    <td align="center">
-      <img width="400" alt="3D PCB model" src="Assets/MasterUnitPCBModel.png"><br>
-      Master Node 3D PCB model
-    </td>
   </tr>
 </table>
 
