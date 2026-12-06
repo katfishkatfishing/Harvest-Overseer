@@ -23,21 +23,21 @@ _Master Unit PCB and Schematics_
 <table>
   <tr>
     <td align="center">
-      <img width="400" alt="Master Node Schematic" src="Assets/MasterUnit_Schematic.jpeg"><br>
+      <img width="400" alt="Master Node Schematic" src="Assets/MasterUnit_Schematic.png"><br>
       Schematic
     </td>
     <td align="center">
-      <img width="400" alt="Master Node PCB Trace Routing" src="Assets/MasterUnit_PCBTraceRouting.jpeg"><br>
+      <img width="400" alt="Master Node PCB Trace Routing" src="Assets/MasterUnit_PCBTraceRouting.png"><br>
       PCB Trace Routing
     </td>
   </tr>
   <tr>
     <td align="center">
-       <img width="400" alt="Master Node 3D PCB Render (Top view)" src="Assets/MasterUnit_3DPCBRender(Top view).jpeg"><br>
+       <img width="400" alt="Master Node 3D PCB Render (Top view)" src="Assets/MasterUnit_3DPCBRender(Top view).png"><br>
       3D PCB Render (Top view)
     </td>
     <td align="center">
-      <img width="400" alt="Master Node PCB Render (Bottom view)" src="Assets/MasterUnit_3DPCBRender(Bottom view).jpeg"><br>
+      <img width="400" alt="Master Node PCB Render (Bottom view)" src="Assets/MasterUnit_3DPCBRender(Bottom view).png"><br>
       3D PCB Render (Bottom view)
     </td>
   </tr>
@@ -68,7 +68,7 @@ The Sensor Node is an autonomous, low-power unit placed in the soil bed to read 
 <table>
   <tr>
     <td align="center">
-       <img width="400" alt="Sensor Node PCB Trace Routing" src="Assets/SensorNode_PCBTraceRoutingNew.png"><br>
+       <img width="400" alt="image" src="https://github.com/user-attachments/assets/bbe8f1d0-461f-4327-b366-43e8302f8f96" /><br>
       PCB Trace Routing
     </td>
     <td align="center">
