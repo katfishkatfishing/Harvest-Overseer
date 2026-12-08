@@ -185,5 +185,5 @@ _Some display ui (done in the Figma software)_
 | Liquid Crystal Display | 3.5 inch ILI9488 DLS24035B | 1 | 11.02 | 11.02 | https://www.aliexpress.com/item/1005004995246210.html?src=google&src=google&albch=shopping&acnt=677-394-9260&isdl=y&slnk=&plac=&mtctp=&albbt=Google_7_shopping&aff_platform=google&aff_short_key=_oFgTQeV&gclsrc=aw.ds&albagn=888888&ds_e_adid=&ds_e_matchtype=&ds_e_device=c&ds_e_network=x&ds_e_product_group_id=&ds_e_product_id=en1005004995246210&ds_e_product_merchant_id=5853011301&ds_e_product_country=MY&ds_e_product_language=en&ds_e_product_channel=online&ds_e_product_store_id=&ds_url_v=2&albcp=23838574272&albag=&isSmbAutoCall=false&needSmbHouyi=false&gad_source=1&gad_campaignid=23838597993&gbraid=0AAAABCtupDNs5V0ThaAf6JEVSN0jM4tdZ |
 | Master Node PCB | jlcpcb | 5 | 0.80 | 4.00 | https://cart.jlcpcb.com/shopcart/cart/ |
 | Sensor Node PCB | jlcpcb | 5 | 1.6 | 8.00 | https://cart.jlcpcb.com/shopcart/cart/ |
-| Shipping | jlcpcb + aliexpress | - | 13.50 | - | - |
-| **Grand Total** | - | - | **68.61** | **94.64** | - |
+| Shipping | jlcpcb + aliexpress | - | 16.80 | 16.80 | - |
+| **Grand Total** | - | - | **88.30** | **115.10** | - |
