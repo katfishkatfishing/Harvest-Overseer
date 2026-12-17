@@ -12,6 +12,18 @@ _It all started when two unemployed dudes stumbled upon a third, equally unemplo
 **Display:** Instant visual updates and shows you clearly what your plant needs.\
 **Battery Powered:** Sensor node is battery powered.  
 
+## Usage
+- Master
+  - Act as primary monitor for all nodes
+  - Display stats
+  - Receive data from all the nodes
+  - Plugged into wall power at all times
+
+- Node
+  - Hub for all the sensors
+  - Use as many as needed for different sensors
+  - Battery powered and rechargeable via USB-C or just plug into wall power
+
 ## PCB & Hardware Architecture 
 ### Master Node (the screen part)
 The Master Node receives sensor data, handles system logic, and drives the local LCD status display.
